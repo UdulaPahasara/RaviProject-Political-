@@ -162,33 +162,14 @@
             line-height: 1.65;
             color: rgba(255, 255, 255, 0.92);
             max-width: 610px;
-            margin-bottom: 36px;
-        }
-
-        .about-hero-play {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 56px;
-            height: 56px;
-            border-radius: 9999px;
-            border: 2px solid rgba(255, 255, 255, 0.9);
-            color: #ffffff;
-            text-decoration: none;
-            transition: transform 0.2s ease, background-color 0.2s ease;
-        }
-
-        .about-hero-play:hover {
-            transform: scale(1.06);
-            background-color: rgba(255, 255, 255, 0.14);
         }
 
         .about-hero-image {
             position: absolute;
-            right: 70px;
+            right: 16px;
             bottom: 0;
-            width: 560px;
-            height: 760px;
+            width: 650px;
+            height: 790px;
             object-fit: contain;
             object-position: bottom center;
             z-index: 2;
@@ -213,6 +194,118 @@
             50% {
                 transform: translate(-50%, 6px);
             }
+        }
+
+        /* Foundations Of Leadership Section (Bottom of About Hero) */
+        .foundations-section {
+            width: 100%;
+            padding: 64px 24px 0;
+            background-color: #ffffff;
+        }
+
+        .foundations-card {
+            max-width: 1248px;
+            min-height: 620px;
+            margin: 0 auto;
+            background-color: rgba(170, 25, 42, 1);
+            border-radius: 16px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 480px 1fr;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.14);
+        }
+
+        .foundations-media {
+            position: relative;
+            background-color: rgba(170, 25, 42, 1);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .foundations-image {
+            width: 100%;
+            height: 100%;
+            min-height: 620px;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+            margin-bottom: -10px;
+            margin-left: 4px;
+        }
+
+        .foundations-content {
+            padding: 52px 56px;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .foundations-title {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 38px;
+            line-height: 1.2;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .foundations-subtitle {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 1.5;
+            color: rgba(255, 255, 255, 0.88);
+            margin-bottom: 36px;
+        }
+
+        .foundations-list {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .foundations-item {
+            display: grid;
+            grid-template-columns: 46px 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .foundations-icon {
+            width: 40px;
+            height: 40px;
+            color: #f59e0b;
+            margin-top: 4px;
+        }
+
+        .foundations-item-body {
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(245, 158, 11, 0.65);
+        }
+
+        .foundations-item:last-child .foundations-item-body {
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .foundations-item-title {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 1.4;
+            color: #ffffff;
+            margin-bottom: 6px;
+        }
+
+        .foundations-item-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 1.65;
+            color: rgba(255, 255, 255, 0.9);
         }
 
         /* About Us Section */
@@ -249,17 +342,17 @@
 
         .about-inner {
             max-width: 1440px;
-            min-height: 620px;
+            min-height: 660px;
             margin: 0 auto;
             position: relative;
         }
 
         .about-image-frame {
             position: absolute;
-            width: 526px;
-            height: 577px;
+            width: 560px;
+            height: 610px;
             top: 24px;
-            left: 130px;
+            left: 96px;
             background-color: #ffffff;
             box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
             overflow: hidden;
@@ -278,9 +371,9 @@
         .about-text-box {
             position: absolute;
             width: 636px;
-            height: 577px;
+            height: 610px;
             top: 24px;
-            left: 690px;
+            left: 696px;
             display: flex;
             flex-direction: column;
             font-family: 'Poppins', sans-serif;
@@ -397,10 +490,10 @@
 
         .about-cta-portrait {
             position: absolute;
-            width: 594px;
-            height: 606px;
-            top: -106px;
-            left: 771px;
+            width: 630px;
+            height: 642px;
+            top: -142px;
+            left: 745px;
             object-fit: contain;
             object-position: bottom center;
             pointer-events: none;
@@ -608,8 +701,20 @@
             }
 
             .about-hero-image {
-                max-width: 440px;
+                max-width: 500px;
                 margin-left: auto;
+            }
+
+            .foundations-card {
+                grid-template-columns: 380px 1fr;
+            }
+
+            .foundations-content {
+                padding: 40px 36px;
+            }
+
+            .foundations-title {
+                font-size: 32px;
             }
 
             .about-inner {
@@ -765,12 +870,33 @@
             }
 
             .about-hero-image {
-                max-width: 300px;
+                max-width: 360px;
                 margin: 0 auto;
             }
 
             .about-hero-scroll-indicator {
                 display: none;
+            }
+
+            .foundations-section {
+                padding: 40px 16px 0;
+            }
+
+            .foundations-card {
+                grid-template-columns: 1fr;
+            }
+
+            .foundations-image {
+                min-height: 380px;
+                max-height: 460px;
+            }
+
+            .foundations-content {
+                padding: 32px 24px;
+            }
+
+            .foundations-title {
+                font-size: 28px;
             }
 
             .about-heading {
@@ -845,11 +971,6 @@
                     <p class="about-hero-desc">
                         Ravindra Jayasinghe’s journey from an accomplished Attorney-at-Law and student leader to a dedicated public representative is a testament to his unwavering commitment to Sri Lanka’s future. Drawing from his rich legal, administrative, and political experience, he is dedicated to building a more prosperous and inclusive Sri Lanka, where everyone has a chance to thrive.
                     </p>
-                    <a href="#about-ravi" class="about-hero-play" aria-label="Read Biography">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                        </svg>
-                    </a>
                 </div>
 
                 <img
@@ -858,7 +979,7 @@
                     class="about-hero-image"
                 >
 
-                <a href="#about-ravi" class="about-hero-scroll-indicator" aria-label="Scroll to biography">
+                <a href="#foundations" class="about-hero-scroll-indicator" aria-label="Scroll to Foundations of Leadership">
                     <svg width="24" height="36" viewBox="0 0 24 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                         <rect x="2" y="2" width="20" height="32" rx="10"></rect>
                         <line x1="12" y1="8" x2="12" y2="14" stroke-linecap="round"></line>
@@ -867,51 +988,69 @@
             </div>
         </section>
 
-        <!-- About Us Section -->
-        <section id="about-ravi" class="about-section" aria-label="About Ravi">
-            <div class="about-heading-wrap">
-                <h2 class="about-heading">
-                    About <span class="about-heading-accent">Ravi</span>
-                </h2>
-            </div>
+        <!-- Foundations Of Leadership Section -->
+        <section id="foundations" class="foundations-section" aria-label="Foundations Of Leadership">
+            <div class="foundations-card">
+                <div class="foundations-media">
+                    <img
+                        src="{{ asset('images/home/intro 3 2.png') }}"
+                        alt="Ravindra Jayasinghe"
+                        class="foundations-image"
+                    >
+                </div>
 
-            <div class="about-band">
-                <div class="about-inner">
-                    <div class="about-image-frame">
-                        <img
-                            src="{{ asset('images/home/Group 1.png') }}"
-                            alt="Ravindra Shiran Jayasinghe"
-                            class="about-portrait-img"
-                        >
-                    </div>
+                <div class="foundations-content">
+                    <h2 class="foundations-title">Foundations Of Leadership</h2>
+                    <p class="foundations-subtitle">Early Life and Education</p>
 
-                    <div id="about-text-box" class="about-text-box">
-                        <div id="about-text-scroll" class="about-text-scroll">
-                            <p>
-                                <span class="about-lead-name">Hapuarachchige Don Ravindra Shiran Jayasinghe</span> was born on 26th February 1969. He completed his primary education at St. John Bosco College, Kaluaggala and with the talents he had and the keenness he paid towards his studies he got lucky enough to go to a reputed school like D.S. Senanayake College, Colombo 7 for secondary education. During his school time he was a very confident, skillful and bright student and those characteristics of him led to many of his achivements. He has placed first in the Bandaranayake Memorial Oratory contest and he was also a member of the Senior Debating Team (1987/1988) which says that he was an extremely talented speaker and debater even at very young age. During school time he was never an introvert character. He always participated in every possible event and his dedication, commitment and well-being he often showed helped him being a Senior Prefect at D. S. Senanayake College, Colombo 7.
-                            </p>
-                            <p>
-                                He was the President of the SLFP Students Union, Avissawella. After pursuing G.C.E. Advanced Level Examination with the ambition of becoming a lawyer he chose the field of law for his higher studies and entered Sri Lanka Law College in 1991 and became an Attorney at Law of the Supreme Court. At Sri Lanka Law College he was a very active personality as he played the roles of the Editor of the Law Students Union in 1993 and also the President of the Law Students Union in 1994. He was also the President of the Students Union of the Law College, allied to the Sri Lanka Freedom Party. Apart from the field of Law he also held the posts like Secretary of the SLFP Youth Organization, Avissawella in 1993, Secretary of the Bar Association of Avissawella, Former Secretary of Avissawella SLFP Central Organization and Organizer of SLPP Avissawella Electorate.
-                            </p>
-                            <p>
-                                After becoming an Attorney at Law he did not stop educating himself there. He pursued his master degree that is Master of Business Administration from University of Bangalore in India. He served as the Chairman of the Rent Board of Avissawella, Director National Water Supply &amp; Drainage Board from 1997 to 2000, Director of thje Nationalo UNESCO Board in 2001, Vice President of Seethawaka Pradeshiya Sabha in 2006 and President of Seethawaka Pradeshiya Sabha from 2007 to 2011. During his tenure at Seethawaka Pradeshiya Sabha he has made a lot of changes in the region. Construction of a new building for Seethawaka Pradeshiya Sabha and opening up a supermarket at Kahahena and Kaluaggala, building Kosgama D. A. Rajapaka library are some of those major work. He is also planning to make many more changes in the years to come which will bring more importance and recognition to Seethawaka region. He thoroughly thinks that the region has much more potentiality to go for newer plans than we have ever seen. He has made plans to develop the whole region covering all the places equally in the areas like Health, Education, Transportation, Road development, Poverty and Tourism etc..
-                            </p>
+                    <div class="foundations-list">
+                        <div class="foundations-item">
+                            <svg class="foundations-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="8" r="4"></circle>
+                                <path d="M6 20v-2a6 6 0 0 1 12 0v2"></path>
+                                <path d="M12 12v8"></path>
+                            </svg>
+                            <div class="foundations-item-body">
+                                <h3 class="foundations-item-title">Born Leader</h3>
+                                <p class="foundations-item-text">
+                                    Hapuarachchige Don Ravindra Shiran Jayasinghe was born on 26th February 1969 in Sri Lanka, beginning a lifelong journey rooted in discipline, integrity, and public service.
+                                </p>
+                            </div>
                         </div>
-                        <div class="about-read-more-wrap">
-                            <button
-                                type="button"
-                                id="about-read-more-btn"
-                                class="about-read-more-btn"
-                                aria-expanded="false"
-                                aria-controls="about-text-scroll"
-                            >
-                                Read More
-                            </button>
+
+                        <div class="foundations-item">
+                            <svg class="foundations-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                            <div class="foundations-item-body">
+                                <h3 class="foundations-item-title">Academic Ascension</h3>
+                                <p class="foundations-item-text">
+                                    He completed primary education at St. John Bosco College, Kaluaggala, and excelled at D.S. Senanayake College, Colombo 7, serving as Senior Prefect and winning the Bandaranayake Memorial Oratory Contest.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="foundations-item">
+                            <svg class="foundations-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14.5 5.5 18.5 9.5"></path>
+                                <path d="m11 9 4-4 5 5-4 4"></path>
+                                <path d="m3 21 8-8"></path>
+                                <path d="M2 21h10"></path>
+                            </svg>
+                            <div class="foundations-item-body">
+                                <h3 class="foundations-item-title">From Books To Beyond</h3>
+                                <p class="foundations-item-text">
+                                    Entering Sri Lanka Law College in 1991, he became an Attorney-at-Law of the Supreme Court, served as President of the Law Students Union, and earned an MBA from the University of Bangalore.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
+
+        
 
         <!-- Bottom of About CTA Section -->
         <section class="about-cta-section" aria-label="Movement and Vision">
