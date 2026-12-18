@@ -23,7 +23,7 @@
                 <a href="#copyright-information" class="footer-link">Copyright Information</a>
             </nav>
             <p class="footer-copyright">
-                Copyright &copy; 2024 Ravindra Shiran Jayasinghe. All rights reserved
+                Copyright &copy; 2026 Ravindra Shiran Jayasinghe | Design By SATASME
             </p>
         </div>
     </div>
