@@ -30,7 +30,7 @@
             <li><a href="{{ url('/#services') }}" class="nav-link">Services</a></li>
             <li><a href="{{ url('/#media') }}" class="nav-link">Media</a></li>
             <li><a href="{{ url('/gallery') }}" class="nav-link">Gallery</a></li>
-            <li><a href="{{ url('/#contact-us') }}" class="nav-link">Contact Us</a></li>
+            <li><a href="{{ url('/contact') }}" class="nav-link">Contact Us</a></li>
         </ul>
     </div>
 </nav>

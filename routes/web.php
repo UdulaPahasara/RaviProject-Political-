@@ -13,3 +13,7 @@ Route::get('/about-ravi', function () {
 Route::get('/gallery', function () {
     return view('gallery');
 });
+
+Route::get('/contact', function () {
+    return view('contact');
+});
