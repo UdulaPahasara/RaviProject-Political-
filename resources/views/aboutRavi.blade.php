@@ -231,8 +231,8 @@
             object-fit: cover;
             object-position: top center;
             display: block;
-            margin-bottom: -10px;
-            margin-left: 4px;
+          
+            margin-left: 2.8px;
         }
 
         .foundations-content {
@@ -306,165 +306,6 @@
             font-size: 14px;
             line-height: 1.65;
             color: rgba(255, 255, 255, 0.9);
-        }
-
-        /* About Us Section */
-        .about-section {
-            width: 100%;
-            padding-top: 80px;
-            background-color: #ffffff;
-        }
-
-        .about-heading-wrap {
-            max-width: 1440px;
-            margin: 0 auto 47px;
-            text-align: center;
-        }
-
-        .about-heading {
-            font-family: 'Poppins', sans-serif;
-            font-weight: 700;
-            font-size: 56px;
-            line-height: 1.1;
-            letter-spacing: 0px;
-            color: rgba(0, 0, 0, 1);
-            display: inline-block;
-        }
-
-        .about-heading-accent {
-            color: rgba(170, 25, 42, 1);
-        }
-
-        .about-band {
-            width: 100%;
-            background-color: #f5f5f5;
-        }
-
-        .about-inner {
-            max-width: 1440px;
-            min-height: 660px;
-            margin: 0 auto;
-            position: relative;
-        }
-
-        .about-image-frame {
-            position: absolute;
-            width: 560px;
-            height: 610px;
-            top: 24px;
-            left: 96px;
-            background-color: #ffffff;
-            box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
-            overflow: hidden;
-            display: flex;
-            align-items: flex-end;
-            justify-content: center;
-        }
-
-        .about-portrait-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: top center;
-        }
-
-        .about-text-box {
-            position: absolute;
-            width: 636px;
-            height: 610px;
-            top: 24px;
-            left: 696px;
-            display: flex;
-            flex-direction: column;
-            font-family: 'Poppins', sans-serif;
-            font-weight: 400;
-            font-size: 15px;
-            line-height: 1.7;
-            letter-spacing: 0px;
-            color: rgba(0, 0, 0, 1);
-        }
-
-        .about-text-scroll {
-            flex: 1;
-            min-height: 0;
-            overflow: hidden;
-            position: relative;
-            text-align: justify;
-            padding-right: 8px;
-        }
-
-        .about-text-scroll::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            right: 8px;
-            bottom: 0;
-            height: 56px;
-            background: linear-gradient(to bottom, rgba(245, 245, 245, 0), #f5f5f5);
-            pointer-events: none;
-            transition: opacity 0.2s ease;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll {
-            overflow-y: auto;
-            scrollbar-width: thin;
-            scrollbar-color: #aa192a #e5e7eb;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::after {
-            opacity: 0;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::-webkit-scrollbar-track {
-            background: #e5e7eb;
-            border-radius: 9999px;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::-webkit-scrollbar-thumb {
-            background: #aa192a;
-            border-radius: 9999px;
-        }
-
-        .about-text-scroll p + p {
-            margin-top: 12px;
-        }
-
-        .about-lead-name {
-            font-weight: 600;
-        }
-
-        .about-read-more-wrap {
-            padding-top: 14px;
-            flex-shrink: 0;
-        }
-
-        .about-read-more-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 10px 22px;
-            background-color: #aa192a;
-            color: #ffffff;
-            font-family: 'Poppins', sans-serif;
-            font-weight: 600;
-            font-size: 14px;
-            line-height: 20px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: background-color 0.2s ease, transform 0.2s ease;
-        }
-
-        .about-read-more-btn:hover {
-            background-color: #8c1422;
-        }
-
-        .about-read-more-btn:active {
-            transform: translateY(1px);
         }
 
         /* Bottom of About Banner */
@@ -717,32 +558,6 @@
                 font-size: 32px;
             }
 
-            .about-inner {
-                min-height: auto;
-                padding: 40px 24px;
-                display: grid;
-                grid-template-columns: 1fr 1.2fr;
-                gap: 32px;
-                align-items: start;
-            }
-
-            .about-image-frame,
-            .about-text-box {
-                position: static;
-                width: 100%;
-                height: auto;
-            }
-
-            .about-image-frame {
-                max-width: 440px;
-                margin: 0 auto;
-                aspect-ratio: 526 / 577;
-            }
-
-            .about-text-box {
-                height: 440px;
-            }
-
             .about-cta-section {
                 padding-top: 40px;
             }
@@ -899,14 +714,6 @@
                 font-size: 28px;
             }
 
-            .about-heading {
-                font-size: 38px;
-            }
-
-            .about-inner {
-                grid-template-columns: 1fr;
-            }
-
             .about-cta-inner {
                 flex-direction: column;
                 align-items: center;
@@ -993,7 +800,7 @@
             <div class="foundations-card">
                 <div class="foundations-media">
                     <img
-                        src="{{ asset('images/home/intro 3 2.png') }}"
+                        src="{{ asset('images/about/child.jpg') }}"
                         alt="Ravindra Jayasinghe"
                         class="foundations-image"
                     >
@@ -1091,25 +898,6 @@
     </main>
 
     @include('footer')
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const box = document.getElementById('about-text-box');
-            const scrollArea = document.getElementById('about-text-scroll');
-            const btn = document.getElementById('about-read-more-btn');
-
-            if (box && scrollArea && btn) {
-                btn.addEventListener('click', function () {
-                    const expanded = box.classList.toggle('is-expanded');
-                    btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-                    btn.textContent = expanded ? 'Read Less' : 'Read More';
-                    if (!expanded) {
-                        scrollArea.scrollTop = 0;
-                    }
-                });
-            }
-        });
-    </script>
 </body>
 </html>
 

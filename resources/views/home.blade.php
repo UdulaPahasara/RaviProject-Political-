@@ -427,7 +427,7 @@
             justify-content: center;
             font-family: 'Poppins', sans-serif;
             font-weight: 400;
-            font-size: 15px;
+            font-size: 17px;
             line-height: 1.7;
             letter-spacing: 0px;
             color: rgba(0, 0, 0, 1);
@@ -575,38 +575,42 @@
         .reach-out-section {
             width: 100%;
             background-color: #ffffff;
-            padding-top: 72px;
+            padding: 72px 24px 0;
         }
 
         .reach-out-inner {
-            max-width: 1440px;
-            height: 701px;
+            max-width: 1200px;
+            min-height: 654px;
             margin: 0 auto;
-            position: relative;
+            display: grid;
+            grid-template-columns: 520px minmax(0, 620px);
+            align-items: center;
+            justify-content: center;
+            gap: 48px;
         }
 
         .reach-out-image {
-            position: absolute;
-            width: 587px;
+            width: 100%;
+            max-width: 520px;
             height: 654px;
-            top: 10px;
-            left: 96px;
             object-fit: contain;
             object-position: bottom center;
+            align-self: end;
+        }
+
+        .reach-out-content {
+            display: flex;
+            flex-direction: column;
         }
 
         .reach-out-heading {
-            position: absolute;
-            width: 682px;
-            height: 194px;
-            top: 0;
-            left: 683px;
             font-family: 'Poppins', sans-serif;
             font-weight: 700;
-            font-size: 56px;
-            line-height: 97px;
+            font-size: 52px;
+            line-height: 1.3;
             letter-spacing: 0px;
             color: #000000;
+            margin-bottom: 12px;
         }
 
         .reach-out-accent {
@@ -614,43 +618,32 @@
         }
 
         .reach-out-label {
-            position: absolute;
-            width: 140px;
-            height: 97px;
-            top: 165px;
-            left: 683px;
             font-family: 'Poppins', sans-serif;
             font-weight: 500;
             font-size: 18px;
-            line-height: 97px;
+            line-height: 32px;
             letter-spacing: 0px;
             color: rgba(0, 0, 0, 0.5);
-            white-space: nowrap;
+            margin-bottom: 28px;
         }
 
         .reach-out-item {
-            position: absolute;
             display: flex;
             align-items: flex-start;
             gap: 24px;
+            padding-left: 24px;
         }
 
         .reach-out-address {
-            width: 370px;
-            top: 262px;
-            left: 753px;
+            margin-bottom: 28px;
         }
 
         .reach-out-email {
-            width: 453px;
-            top: 414px;
-            left: 753px;
+            margin-bottom: 28px;
         }
 
         .reach-out-phone {
-            width: 342px;
-            top: 534px;
-            left: 754px;
+            margin-bottom: 0;
         }
 
         .reach-out-icon {
