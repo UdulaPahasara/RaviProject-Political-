@@ -413,8 +413,10 @@
             position: absolute;
             top: 112px;
             right: 120px;
+            width: 477px;
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 28px;
             padding-bottom: 16px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.22);
@@ -436,14 +438,17 @@
 
         .footer-meta {
             position: absolute;
+            width: 477px;
             top: 194px;
             right: 120px;
             color: #ffffff;
+            text-align: center;
         }
 
         .footer-links {
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
             font-weight: 700;
             font-size: 16px;
@@ -654,7 +659,7 @@
             <div class="contact-container">
                 <div class="contact-left">
                     <h1 class="contact-title">
-                        Connect With Us: Let’s<br>
+                        Connect With Us Let’s<br>
                         Build A Better Sri<br>
                         Lanka Together
                     </h1>

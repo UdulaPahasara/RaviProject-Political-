@@ -440,8 +440,10 @@
             position: absolute;
             top: 112px;
             right: 120px;
+            width: 477px;
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 28px;
             padding-bottom: 16px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.22);
@@ -465,16 +467,18 @@
 
         .footer-meta {
             position: absolute;
-            width: auto;
+            width: 477px;
             height: 69px;
             top: 194px;
             right: 120px;
             color: #ffffff;
+            text-align: center;
         }
 
         .footer-links {
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
             font-family: 'Poppins', sans-serif;
             font-weight: 700;
@@ -773,7 +777,7 @@
             <div class="about-hero-inner">
                 <div class="about-hero-content">
                     <h1 class="about-hero-title">
-                        Ravindra Jayasinghe:<br>
+                        Ravindra Jayasinghe<br>
                         Visionary Leader And<br>
                         Champion Of Progress
                     </h1>

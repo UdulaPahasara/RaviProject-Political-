@@ -21,3 +21,7 @@ Route::get('/contact', function () {
 Route::get('/media', function () {
     return view('media');
 });
+
+Route::get('/services', function () {
+    return view('services');
+});
