@@ -447,6 +447,17 @@
 
         .about-read-more-wrap {
             padding-top: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .about-ravi-logo {
+            width: 170px;
+            height: auto;
+            max-height: 84px;
+            object-fit: contain;
         }
 
         .about-read-more-btn {
@@ -1132,6 +1143,11 @@
                             <a href="{{ url('/about-ravi') }}" class="about-read-more-btn">
                                 Read More
                             </a>
+                            <img
+                                src="{{ asset('images/logo/logo-black.png') }}"
+                                alt="Ravindra Jayasinghe Logo"
+                                class="about-ravi-logo"
+                            >
                         </div>
                     </div>
                 </div>
