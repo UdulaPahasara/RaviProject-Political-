@@ -285,6 +285,10 @@
             margin-bottom: 48px;
         }
 
+        .media-featured-card.is-hidden {
+            display: none;
+        }
+
         .media-featured-thumb {
             position: relative;
             min-height: 360px;
@@ -887,15 +891,15 @@
                     </div>
 
                     <div class="media-filter-tabs" role="tablist" aria-label="Filter media by category">
-                        <button type="button" class="media-filter-btn is-active" data-filter="all">All</button>
-                        <button type="button" class="media-filter-btn" data-filter="speeches">Speeches</button>
-                        <button type="button" class="media-filter-btn" data-filter="interviews">Interviews</button>
-                        <button type="button" class="media-filter-btn" data-filter="press">Press Releases</button>
+                        <button type="button" role="tab" aria-selected="true" class="media-filter-btn is-active" data-filter="all">All</button>
+                        <button type="button" role="tab" aria-selected="false" class="media-filter-btn" data-filter="speeches">Speeches</button>
+                        <button type="button" role="tab" aria-selected="false" class="media-filter-btn" data-filter="interviews">Interviews</button>
+                        <button type="button" role="tab" aria-selected="false" class="media-filter-btn" data-filter="press">Press Releases</button>
                     </div>
                 </div>
 
                 <!-- Featured Story -->
-                <article class="media-featured-card">
+                <article class="media-featured-card" data-category="speeches">
                     <div class="media-featured-thumb">
                         <img src="{{ asset('images/media/featured.jpg') }}" alt="Featured Keynote Address">
                         <span class="media-featured-badge">Featured</span>
@@ -1038,30 +1042,33 @@
     @include('footer')
 
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
+        (function () {
             const buttons = document.querySelectorAll('.media-filter-btn');
-            const cards = document.querySelectorAll('.media-card');
+            const filterables = document.querySelectorAll('.media-featured-card, .media-card');
+
+            function applyFilter(filter) {
+                buttons.forEach(function (b) {
+                    const isActive = b.getAttribute('data-filter') === filter;
+                    b.classList.toggle('is-active', isActive);
+                    b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+                });
+
+                filterables.forEach(function (item) {
+                    const category = item.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        item.classList.remove('is-hidden');
+                    } else {
+                        item.classList.add('is-hidden');
+                    }
+                });
+            }
 
             buttons.forEach(function (btn) {
                 btn.addEventListener('click', function () {
-                    const filter = btn.getAttribute('data-filter');
-
-                    buttons.forEach(function (b) {
-                        b.classList.remove('is-active');
-                    });
-                    btn.classList.add('is-active');
-
-                    cards.forEach(function (card) {
-                        const category = card.getAttribute('data-category');
-                        if (filter === 'all' || category === filter) {
-                            card.classList.remove('is-hidden');
-                        } else {
-                            card.classList.add('is-hidden');
-                        }
-                    });
+                    applyFilter(btn.getAttribute('data-filter'));
                 });
             });
-        });
+        })();
     </script>
 </body>
 </html>
