@@ -166,14 +166,16 @@
 
         .about-hero-image {
             position: absolute;
-            right: 16px;
+            right: -65px;
             bottom: 0;
-            width: 650px;
+            width: 720px;
             height: 790px;
             object-fit: contain;
             object-position: bottom center;
             z-index: 2;
             pointer-events: none;
+            margin-bottom: -10px;
+            
         }
 
         .about-hero-scroll-indicator {
@@ -324,7 +326,7 @@
 
         .about-cta-inner {
             max-width: 1440px;
-            height: 500px;
+            height: 490px;
             margin: 0 auto;
             position: relative;
         }
