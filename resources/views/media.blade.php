@@ -455,6 +455,11 @@
             line-height: 1.4;
             color: #111827;
             margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 2.8em;
         }
 
         .media-card-excerpt {
@@ -462,13 +467,18 @@
             line-height: 1.65;
             color: #4b5563;
             margin-bottom: 20px;
-            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
         }
 
         .media-card-readmore {
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            margin-top: auto;
+            padding-top: 4px;
             font-size: 14px;
             font-weight: 600;
             color: #aa192a;
@@ -887,7 +897,7 @@
                 <!-- Featured Story -->
                 <article class="media-featured-card">
                     <div class="media-featured-thumb">
-                        <img src="{{ asset('images/home/intro.jpg') }}" alt="Featured Keynote Address">
+                        <img src="{{ asset('images/media/featured.jpg') }}" alt="Featured Keynote Address">
                         <span class="media-featured-badge">Featured</span>
                     </div>
                     <div class="media-featured-body">
@@ -918,45 +928,50 @@
                             'category' => 'speeches',
                             'label' => 'Speech',
                             'date' => 'Recent Highlight',
-                            'image' => 'images/home/Group 6.png',
+                            'image' => 'images/media/speech.jpg',
                             'title' => 'Strengthening Local Governance & Public Infrastructure in Seethawaka',
-                            'excerpt' => 'Highlights from the community development forum focusing on road networks, clean water access, and modern public library facilities.',
-                            'url' => '#media-hub',
+                            'excerpt' => 'ශ්‍රී ලංකා පොදුජන පෙරමුණේ පළාත් පාලන කොට්ඨාස රැස්වීම් මාලාවේ කොළඹ  දිස්ත්‍රික්කයේ අවිස්සාවේල්ල ආසනයේ ජනහමු පැවැත්විණි.
+                                          අවිස්සාවේල්ල ආසනයේ ජනහමු එහි ආසන සංවිධායක නීතිඥ රවීන්ද්‍ර ජයසිංහ මහතාගේ අධීක්ෂණයෙන් සීතාවක ප්‍රාදේශීය සභා මන්ත්‍රී උපුල් ප්‍රසන්න මහතාගේ සංවිධානයෙන් පින්නවල කොට්ඨාශයේදීත්, සීතාවක ප්‍රාදේශීය සභා මන්ත්‍රීණී ගීතාමනී ස්වර්ණලතා මහත්මියගේ සංවිධානයෙන් දිද්දෙණියේ කොට්ඨාශයේදීත්, සීතාවක ප්‍රාදේශීය සභා මන්ත්‍රී අයෝම මදුප්‍රසාද් මහතාගේ සංවිධානයෙන් පාදුක්ක කොට්ඨාසයේදීත් මෙම ජන හමු පැවැත්විණි. 
+                                          මෙම අවස්ථාවන් සඳහා ශ්‍රී ලංකා පොදුජන පෙරමුණේ  මෙහෙයුම් ප්‍රධානී හිටපු අමාත්‍ය ජොන්ස්ටන් ප්‍රනාන්දු හිටපු පාර්ලිමේන්තු මන්ත්‍රීවරුන් වන ලලිත් වර්ණකුමාර, ඩබ්ලිව්. ඩී වීරසිංහ, චින්තක අමල් මායාදුන්න යන මහත්වරුන් ඇතුළු පක්ෂ ක්‍රියාකාරීන් සහභාගී විය..',
+                            'url' => 'https://web.facebook.com/ravindrajayasingheorg?rdid=rt2oZA0oeKiYw22K&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F1FrEaGtZUR%2F%3F_rdc%3D1%26_rdr#',
                         ],
                         [
                             'category' => 'interviews',
                             'label' => 'Interview',
                             'date' => 'Television Feature',
-                            'image' => 'images/home/Group 1.png',
-                            'title' => 'In Conversation: Law, Public Administration, and Youth Empowerment',
-                            'excerpt' => 'An in-depth discussion on transitioning from legal practice at the Supreme Court to grassroots regional development.',
-                            'url' => '#media-hub',
+                            'image' => 'images/home/intro.jpg',
+                            'title' => 'නීතිඥ රවින්ද්‍ර ජයසිංහ මහතා සහභාගී වූ සටන වැඩසටහන..',
+                            'excerpt' => 'ශ්‍රී ලංකාවේ ආර්ථික ගමනේ සුවිශේෂී හැරවුම් ලක්ෂයක් සනිටුහන් කරමින්, දශක 5කට අධික කාලයකට පසුව මෙරට ඉතිහාසයේ පෙරළිකාර ආර්ථික ජයග්‍රහණයක් අත්කර ගැනීමට සමත්ව තිබේ. ඒ අනුව 1970 වසරෙන් පසු පළමු වතාවට රජයක් අය වැය අතිරික්තයක් වාර්තා කර ඇත',
+                            'url' => 'https://web.facebook.com/share/v/1dZV37FN1p/',
                         ],
                         [
                             'category' => 'press',
                             'label' => 'Press Release',
                             'date' => 'Official Statement',
-                            'image' => 'images/home/AboutRavi.png',
-                            'title' => 'Community Welfare & Education Support Initiative Announced',
-                            'excerpt' => 'New regional outreach program supporting school libraries, vocational training, and small-scale entrepreneurs across Avissawella.',
-                            'url' => '#media-hub',
+                            'image' => 'images/media/Screenshot (326).png',
+                            'title' => 'නීතිඥ රවීන්ද්‍ර ජයසිංහ වැඩිම මනාපයෙන් කොළඹ දිස්ත්‍රීක්කයෙන් පාර්ලිමේන්තුවට.',
+                            'excerpt' => '',
+                            'url' => 'https://web.facebook.com/share/v/1GEPdFhLa7/',
                         ],
                         [
                             'category' => 'speeches',
                             'label' => 'Speech',
                             'date' => 'Public Rally',
-                            'image' => 'images/home/intro.jpg',
-                            'title' => 'Uniting Communities for Transparent & Accountable Leadership',
-                            'excerpt' => 'Key takeaways from the public gathering emphasizing integrity, disciplined administration, and equal opportunity.',
+                            'image' => 'images/media/speech2.jpg',
+                            'title' => 'නීතීඥ රවීන්ද්‍ර ජයසිංහ මැතිතුමාගෙ ජයග්‍රහනය තහවුරු කිරීම ',
+                            'excerpt' => 'නීතීඥ රවීන්ද්‍ර ජයසිංහ මැතිතුමාගෙ ජයග්‍රහනය තහවුරු කිරීම සඳහා සාලාව හා කොස්ගම ප්‍රදේශ වල පැවති ජනහමු අතරතුර,
+නීතිඥ රවීන්ද්‍ර ජයසිංහ වැඩිම මනාපයෙන් කොළඹ දිස්ත්‍රීක්කයෙන් පාර්ලිමේන්තුවට.',
                             'url' => '#media-hub',
                         ],
                         [
                             'category' => 'interviews',
                             'label' => 'Interview',
                             'date' => 'Radio & Print',
-                            'image' => 'images/home/slogan/sloganRavi.png',
-                            'title' => 'Reflecting on a Decade of Service at Seethawaka Pradeshiya Sabha',
-                            'excerpt' => 'Looking back at milestone projects including public markets, administrative buildings, and future tourism plans.',
+                            'image' => 'images/media/poorguy.jpg',
+                            'title' => 'නීතීඥ රවීන්ද්‍ර ජයසිංහ මැතිතුමාගෙ ජයග්‍රහනය',
+                            'excerpt' => 'නීතීඥ රවීන්ද්‍ර ජයසිංහ මැතිතුමාගෙ ජයග්‍රහනය තහවුරු කිරීම සඳහා පින්නවල ප්‍රදේශයේ පැවති ජනහමු අතරතුර,
+                                         නීතිඥ රවීන්ද්‍ර ජයසිංහ වැඩිම මනාපයෙන් කොළඹ දිස්ත්‍රීක්කයෙන් පාර්ලිමේන්තුවට.
+                                         මනාප අංකය: අංක 02 ',
                             'url' => '#media-hub',
                         ],
                         [
@@ -981,8 +996,14 @@
                             <div class="media-card-body">
                                 <span class="media-card-date">{{ $item['date'] }}</span>
                                 <h3 class="media-card-title">{{ $item['title'] }}</h3>
-                                <p class="media-card-excerpt">{{ $item['excerpt'] }}</p>
-                                <a href="{{ $item['url'] }}" class="media-card-readmore">
+                                @if (!empty($item['excerpt']))
+                                    <p class="media-card-excerpt">{{ \Illuminate\Support\Str::limit($item['excerpt'], 140) }}</p>
+                                @endif
+                                <a
+                                    href="{{ $item['url'] }}"
+                                    class="media-card-readmore"
+                                    @if (str_starts_with($item['url'], 'http')) target="_blank" rel="noopener noreferrer" @endif
+                                >
                                     View Details
                                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                         <line x1="5" y1="12" x2="19" y2="12"></line>
