@@ -17,3 +17,7 @@ Route::get('/gallery', function () {
 Route::get('/contact', function () {
     return view('contact');
 });
+
+Route::get('/media', function () {
+    return view('media');
+});
