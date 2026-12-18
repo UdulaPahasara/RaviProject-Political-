@@ -7,7 +7,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@600;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+Sinhala:wght@600;700;800&family=Poppins:wght@500;600;700&family=Yaldevi:wght@600;700&display=swap" rel="stylesheet">
 
     <style>
         *, *::before, *::after {
@@ -132,6 +132,113 @@
             object-fit: cover;
             object-position: center;
             display: block;
+        }
+
+        /* Hero Bottom Sinhala Slogan Banner */
+        .hero-slogan-banner {
+            width: 100%;
+            background: linear-gradient(135deg, #991322 0%, #aa192a 50%, #7f0f1c 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 32px 24px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+            margin-top: 30px;
+        }
+
+        .hero-slogan-banner::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                110deg,
+                transparent 25%,
+                rgba(255, 255, 255, 0.08) 45%,
+                rgba(251, 191, 36, 0.12) 50%,
+                rgba(255, 255, 255, 0.08) 55%,
+                transparent 75%
+            );
+            transform: translateX(-100%);
+            animation: sloganShimmer 5.5s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        .hero-slogan-inner {
+            max-width: 1440px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-slogan-text {
+            font-family: 'Gemunu Libre', 'Yaldevi', 'Noto Sans Sinhala', 'Iskoola Pota', 'Nirmala UI', sans-serif;
+            font-weight: 800;
+            font-size: clamp(22px, 2.8vw, 40px);
+            line-height: 1.45;
+            letter-spacing: 0.01em;
+            color: #ffffff;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+            animation: sloganFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        .hero-slogan-accent {
+            display: block;
+            width: 120px;
+            height: 4px;
+            margin: 12px auto 0;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #f59e0b, #fde68a, #f59e0b);
+            background-size: 200% 100%;
+            animation: sloganLineExpand 1s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both,
+                       sloganGoldFlow 3.5s linear infinite;
+        }
+
+        @keyframes sloganFadeUp {
+            0% {
+                opacity: 0;
+                transform: translateY(18px) scale(0.98);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes sloganLineExpand {
+            0% {
+                opacity: 0;
+                transform: scaleX(0);
+            }
+            100% {
+                opacity: 1;
+                transform: scaleX(1);
+            }
+        }
+
+        @keyframes sloganGoldFlow {
+            0% {
+                background-position: 0% 50%;
+            }
+            100% {
+                background-position: 200% 50%;
+            }
+        }
+
+        @keyframes sloganShimmer {
+            0%, 20% {
+                transform: translateX(-100%);
+            }
+            65%, 100% {
+                transform: translateX(100%);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .hero-slogan-banner::before,
+            .hero-slogan-text,
+            .hero-slogan-accent {
+                animation: none;
+            }
         }
 
         /* Slogan Bar (Bottom of Hero) */
@@ -998,6 +1105,16 @@
                 alt="Ravindra Jayasinghe Intro"
                 class="hero-image"
             >
+        </section>
+
+        <!-- Hero Bottom Sinhala Slogan -->
+        <section class="hero-slogan-banner" aria-label="Campaign Slogan">
+            <div class="hero-slogan-inner">
+                <p class="hero-slogan-text">
+                    කොළඹට උගත් , බුද්ධිමත් , ප්‍රතිපත්තිගරුක නායකත්වය
+                </p>
+                <span class="hero-slogan-accent" aria-hidden="true"></span>
+            </div>
         </section>
        
 
