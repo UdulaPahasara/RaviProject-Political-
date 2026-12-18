@@ -146,7 +146,7 @@
 
         .about-hero-content {
             position: absolute;
-            top: 185px;
+            top: 165px;
             left: 96px;
             width: 670px;
             z-index: 2;
@@ -173,14 +173,15 @@
 
         .about-hero-image {
             position: absolute;
-            right: 16px;
+            right: -65px;
             bottom: 0;
-            width: 650px;
+            width: 720px;
             height: 790px;
             object-fit: contain;
             object-position: bottom center;
             z-index: 2;
             pointer-events: none;
+            margin-bottom: -10px;
         }
 
         .about-hero-scroll-indicator {
@@ -413,9 +414,7 @@
                 left: auto;
                 right: 32px;
             }
-        }
 
-        @media (max-width: 1439px) {
             .about-hero-section {
                 height: auto;
                 min-height: 620px;
