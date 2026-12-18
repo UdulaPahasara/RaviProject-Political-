@@ -1,0 +1,9 @@
+/node_modules
+/tests
+/.git
+/.github
+.env
+.env.*
+storage/*.key
+storage/logs/*
+
