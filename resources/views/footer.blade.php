@@ -19,7 +19,7 @@
             <a href="{{ url('/about-ravi') }}" class="footer-page-link">About Ravi</a>
             <a href="{{ url('/#services') }}" class="footer-page-link">Services</a>
             <a href="{{ url('/#media') }}" class="footer-page-link">Media</a>
-            <a href="{{ url('/#gallery') }}" class="footer-page-link">Gallery</a>
+            <a href="{{ url('/gallery') }}" class="footer-page-link">Gallery</a>
             <a href="{{ url('/#contact-us') }}" class="footer-page-link">Contact Us</a>
         </nav>
 

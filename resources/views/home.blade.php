@@ -1119,7 +1119,7 @@
         <section id="about-ravi" class="about-section" aria-label="About Ravi">
             <div class="about-heading-wrap">
                 <h2 class="about-heading">
-                    About <span class="about-heading-accent">Ravi</span>
+                    About <span class="about-heading-accent">Ravi Jayasinghe</span>
                 </h2>
             </div>
 

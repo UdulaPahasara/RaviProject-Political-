@@ -9,3 +9,7 @@ Route::get('/', function () {
 Route::get('/about-ravi', function () {
     return view('aboutRavi');
 });
+
+Route::get('/gallery', function () {
+    return view('gallery');
+});
