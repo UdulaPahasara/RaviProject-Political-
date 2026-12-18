@@ -28,7 +28,9 @@
         <ul id="navbar-links" class="navbar-links">
             <li><a href="{{ url('/') }}" class="nav-link">Home</a></li>
             <li><a href="#about-ravi" class="nav-link">About Ravi</a></li>
-            <li><a href="#services-media" class="nav-link">Services Media</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#media" class="nav-link">Media</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
             <li><a href="#contact-us" class="nav-link">Contact Us</a></li>
         </ul>
     </div>
