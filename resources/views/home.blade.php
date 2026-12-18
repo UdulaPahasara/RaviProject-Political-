@@ -32,7 +32,7 @@
         .site-navbar {
             width: 100%;
             height: 109px;
-            background-color: #f00000;
+            background-color: rgba(170, 25, 42, 1);
             position: sticky;
             top: 0;
             z-index: 50;
@@ -764,6 +764,33 @@
             object-fit: contain;
         }
 
+        .footer-page-nav {
+            position: absolute;
+            top: 112px;
+            right: 120px;
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+        }
+
+        .footer-page-link {
+            font-family: 'Inter', 'Poppins', sans-serif;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 20px;
+            color: rgba(255, 255, 255, 0.92);
+            text-decoration: none;
+            white-space: nowrap;
+            transition: color 0.2s ease, opacity 0.2s ease;
+        }
+
+        .footer-page-link:hover {
+            color: #fbbf24;
+            opacity: 1;
+        }
+
         .footer-meta {
             position: absolute;
             width: auto;
@@ -925,16 +952,24 @@
                 height: auto;
                 padding: 40px 24px;
                 display: flex;
+                flex-wrap: wrap;
                 align-items: center;
                 justify-content: space-between;
                 gap: 24px;
             }
 
             .footer-logo-link,
+            .footer-page-nav,
             .footer-meta {
                 position: static;
                 width: auto;
                 height: auto;
+            }
+
+            .footer-page-nav {
+                flex-wrap: wrap;
+                gap: 18px;
+                padding-bottom: 12px;
             }
 
             .footer-logo-link,
@@ -1069,6 +1104,11 @@
                 text-align: center;
             }
 
+            .footer-page-nav {
+                justify-content: center;
+                gap: 14px 20px;
+            }
+
             .footer-links {
                 flex-wrap: wrap;
                 justify-content: center;
@@ -1164,42 +1204,7 @@
             </div>
         </section>
 
-        <!-- Bottom of About CTA Section -->
-        <section class="about-cta-section" aria-label="Movement and Vision">
-            <div class="about-cta-banner">
-                <div class="about-cta-inner">
-                    <div class="about-cta-group">
-                        <div class="about-cta-col-1">
-                            <h3 class="about-cta-title">Join The Movement : Make A Diffrentce</h3>
-                            <p class="about-cta-subtitle">Join Team Ravindra Jayasinghe,</p>
-                            <a href="#join-team" class="about-cta-arrow-link" aria-label="Join Team Ravindra Jayasinghe">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <line x1="3" y1="12" x2="21" y2="12"></line>
-                                    <polyline points="15 6 21 12 15 18"></polyline>
-                                </svg>
-                            </a>
-                        </div>
-
-                        <div class="about-cta-col-2">
-                            <h3 class="about-cta-title">Submit Your Vision For Sri Lanka</h3>
-                            <p class="about-cta-subtitle">Share Your Ideas</p>
-                            <a href="#share-ideas" class="about-cta-arrow-link" aria-label="Share Your Ideas">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <line x1="3" y1="12" x2="21" y2="12"></line>
-                                    <polyline points="15 6 21 12 15 18"></polyline>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-
-                    <img
-                        src="{{ asset('images/home/intro 3 2.png') }}"
-                        alt="Ravindra Jayasinghe"
-                        class="about-cta-portrait"
-                    >
-                </div>
-            </div>
-        </section>
+   
 
         <!-- Reach Out Section -->
         <section id="contact-us" class="reach-out-section" aria-label="Reach Out">
