@@ -391,18 +391,20 @@
         }
 
         .about-inner {
-            max-width: 1440px;
+            max-width: 1200px;
             min-height: 620px;
             margin: 0 auto;
-            position: relative;
+            padding: 32px 24px;
+            display: grid;
+            grid-template-columns: 526px minmax(0, 610px);
+            align-items: center;
+            justify-content: center;
+            gap: 48px;
         }
 
         .about-image-frame {
-            position: absolute;
             width: 526px;
             height: 577px;
-            top: 24px;
-            left: 130px;
             background-color: #ffffff;
             box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
             overflow: hidden;
@@ -419,13 +421,10 @@
         }
 
         .about-text-box {
-            position: absolute;
-            width: 636px;
-            height: 577px;
-            top: 24px;
-            left: 690px;
+            width: 100%;
             display: flex;
             flex-direction: column;
+            justify-content: center;
             font-family: 'Poppins', sans-serif;
             font-weight: 400;
             font-size: 15px;
@@ -434,52 +433,11 @@
             color: rgba(0, 0, 0, 1);
         }
 
-        .about-text-scroll {
-            flex: 1;
-            min-height: 0;
-            overflow: hidden;
-            position: relative;
+        .about-text-content {
             text-align: justify;
-            padding-right: 8px;
         }
 
-        .about-text-scroll::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            right: 8px;
-            bottom: 0;
-            height: 56px;
-            background: linear-gradient(to bottom, rgba(245, 245, 245, 0), #f5f5f5);
-            pointer-events: none;
-            transition: opacity 0.2s ease;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll {
-            overflow-y: auto;
-            scrollbar-width: thin;
-            scrollbar-color: #aa192a #e5e7eb;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::after {
-            opacity: 0;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::-webkit-scrollbar-track {
-            background: #e5e7eb;
-            border-radius: 9999px;
-        }
-
-        .about-text-box.is-expanded .about-text-scroll::-webkit-scrollbar-thumb {
-            background: #aa192a;
-            border-radius: 9999px;
-        }
-
-        .about-text-scroll p + p {
+        .about-text-content p + p {
             margin-top: 12px;
         }
 
@@ -488,8 +446,7 @@
         }
 
         .about-read-more-wrap {
-            padding-top: 14px;
-            flex-shrink: 0;
+            padding-top: 22px;
         }
 
         .about-read-more-btn {
@@ -505,6 +462,7 @@
             line-height: 20px;
             border: none;
             border-radius: 6px;
+            text-decoration: none;
             cursor: pointer;
             transition: background-color 0.2s ease, transform 0.2s ease;
         }
@@ -890,12 +848,11 @@
                 display: grid;
                 grid-template-columns: 1fr 1.2fr;
                 gap: 32px;
-                align-items: start;
+                align-items: center;
             }
 
             .about-image-frame,
             .about-text-box {
-                position: static;
                 width: 100%;
                 height: auto;
             }
@@ -904,10 +861,6 @@
                 max-width: 440px;
                 margin: 0 auto;
                 aspect-ratio: 526 / 577;
-            }
-
-            .about-text-box {
-                height: 440px;
             }
 
             .about-cta-section {
@@ -1176,28 +1129,16 @@
                         >
                     </div>
 
-                    <div id="about-text-box" class="about-text-box">
-                        <div id="about-text-scroll" class="about-text-scroll">
+                    <div class="about-text-box">
+                        <div class="about-text-content">
                             <p>
                                 <span class="about-lead-name">Hapuarachchige Don Ravindra Shiran Jayasinghe</span> was born on 26th February 1969. He completed his primary education at St. John Bosco College, Kaluaggala and with the talents he had and the keenness he paid towards his studies he got lucky enough to go to a reputed school like D.S. Senanayake College, Colombo 7 for secondary education. During his school time he was a very confident, skillful and bright student and those characteristics of him led to many of his achivements. He has placed first in the Bandaranayake Memorial Oratory contest and he was also a member of the Senior Debating Team (1987/1988) which says that he was an extremely talented speaker and debater even at very young age. During school time he was never an introvert character. He always participated in every possible event and his dedication, commitment and well-being he often showed helped him being a Senior Prefect at D. S. Senanayake College, Colombo 7.
                             </p>
-                            <p>
-                                He was the President of the SLFP Students Union, Avissawella. After pursuing G.C.E. Advanced Level Examination with the ambition of becoming a lawyer he chose the field of law for his higher studies and entered Sri Lanka Law College in 1991 and became an Attorney at Law of the Supreme Court. At Sri Lanka Law College he was a very active personality as he played the roles of the Editor of the Law Students Union in 1993 and also the President of the Law Students Union in 1994. He was also the President of the Students Union of the Law College, allied to the Sri Lanka Freedom Party. Apart from the field of Law he also held the posts like Secretary of the SLFP Youth Organization, Avissawella in 1993, Secretary of the Bar Association of Avissawella, Former Secretary of Avissawella SLFP Central Organization and Organizer of SLPP Avissawella Electorate.
-                            </p>
-                            <p>
-                                After becoming an Attorney at Law he did not stop educating himself there. He pursued his master degree that is Master of Business Administration from University of Bangalore in India. He served as the Chairman of the Rent Board of Avissawella, Director National Water Supply &amp; Drainage Board from 1997 to 2000, Director of thje Nationalo UNESCO Board in 2001, Vice President of Seethawaka Pradeshiya Sabha in 2006 and President of Seethawaka Pradeshiya Sabha from 2007 to 2011. During his tenure at Seethawaka Pradeshiya Sabha he has made a lot of changes in the region. Construction of a new building for Seethawaka Pradeshiya Sabha and opening up a supermarket at Kahahena and Kaluaggala, building Kosgama D. A. Rajapaka library are some of those major work. He is also planning to make many more changes in the years to come which will bring more importance and recognition to Seethawaka region. He thoroughly thinks that the region has much more potentiality to go for newer plans than we have ever seen. He has made plans to develop the whole region covering all the places equally in the areas like Health, Education, Transportation, Road development, Poverty and Tourism etc..
-                            </p>
                         </div>
                         <div class="about-read-more-wrap">
-                            <button
-                                type="button"
-                                id="about-read-more-btn"
-                                class="about-read-more-btn"
-                                aria-expanded="false"
-                                aria-controls="about-text-scroll"
-                            >
+                            <a href="{{ url('/about-ravi') }}" class="about-read-more-btn">
                                 Read More
-                            </button>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -1271,25 +1212,6 @@
     </main>
 
     @include('footer')
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const box = document.getElementById('about-text-box');
-            const scrollArea = document.getElementById('about-text-scroll');
-            const btn = document.getElementById('about-read-more-btn');
-
-            if (box && scrollArea && btn) {
-                btn.addEventListener('click', function () {
-                    const expanded = box.classList.toggle('is-expanded');
-                    btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-                    btn.textContent = expanded ? 'Read Less' : 'Read More';
-                    if (!expanded) {
-                        scrollArea.scrollTop = 0;
-                    }
-                });
-            }
-        });
-    </script>
 </body>
 </html>
 
