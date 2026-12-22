@@ -171,6 +171,15 @@
             max-width: 610px;
         }
 
+        .about-hero-name-logo {
+            display: block;
+            width: 420px;
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            object-fit: contain;
+        }
+
         .about-hero-image {
             position: absolute;
             right: -65px;
@@ -734,6 +743,11 @@
                     <p class="about-hero-desc">
                         Explore how Attorney-at-Law Ravindra Jayasinghe serves the people of Seethawaka and the Colombo District through legal guidance, public infrastructure development, education, and community welfare programs.
                     </p>
+                    <img
+                        src="{{ asset('images/raviname/new.png') }}"
+                        alt="රවීන්ද්‍ර ජයසිංහ"
+                        class="about-hero-name-logo"
+                    >
                 </div>
 
                 <img

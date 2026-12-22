@@ -171,6 +171,15 @@
             max-width: 610px;
         }
 
+        .about-hero-name-logo {
+            display: block;
+            width: 420px;
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            object-fit: contain;
+        }
+
         .about-hero-image {
             position: absolute;
             right: -65px;
@@ -869,6 +878,11 @@
                     <p class="about-hero-desc">
                         Stay connected with Ravindra Jayasinghe’s latest speeches, interviews, press releases, and community highlights. Explore verified news coverage and media resources documenting his work for Seethawaka and Sri Lanka.
                     </p>
+                    <img
+                        src="{{ asset('images/raviname/new.png') }}"
+                        alt="රවීන්ද්‍ර ජයසිංහ"
+                        class="about-hero-name-logo"
+                    >
                 </div>
 
                 <img

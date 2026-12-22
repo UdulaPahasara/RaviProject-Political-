@@ -170,6 +170,15 @@
             max-width: 610px;
         }
 
+        .contact-hero-name-logo {
+            display: block;
+            width: 420px;
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            object-fit: contain;
+        }
+
         .contact-portrait {
             position: absolute;
             right: -65px;
@@ -668,6 +677,11 @@
                     <p class="contact-desc">
                         We’d love to hear from you! Your thoughts and feedback are crucial as we work to create positive change and strengthen our community. Let’s join forces and make a meaningful difference together.
                     </p>
+                    <img
+                        src="{{ asset('images/raviname/new.png') }}"
+                        alt="රවීන්ද්‍ර ජයසිංහ"
+                        class="contact-hero-name-logo"
+                    >
                 </div>
 
                 <img
