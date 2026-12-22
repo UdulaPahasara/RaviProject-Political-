@@ -40,6 +40,7 @@
     </div>
 </nav>
 
+<link href="https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@700;800&display=swap" rel="stylesheet">
 <style>
     .navbar-constituency {
         position: absolute;
@@ -49,25 +50,29 @@
         display: inline-flex;
         flex-direction: column;
         justify-content: center;
-        line-height: 1.2;
+        line-height: 1.1;
         padding-left: 12px;
         border-left: 3px solid #fbbf24;
         white-space: nowrap;
-        font-family: 'Noto Sans Sinhala', 'Gemunu Libre', 'Yaldevi', 'Iskoola Pota', 'Nirmala UI', sans-serif;
+        font-family: 'Gemunu Libre', sans-serif;
     }
 
     .navbar-constituency-sub {
-        font-size: 11px;
-        font-weight: 700;
+        font-family: 'Gemunu Libre', sans-serif;
+        font-size: 14px;
+        font-weight: 800;
+        font-style: italic;
         color: #fde68a;
-        letter-spacing: 0.03em;
+        letter-spacing: 0.02em;
     }
 
     .navbar-constituency-main {
-        font-size: 15px;
+        font-family: 'Gemunu Libre', sans-serif;
+        font-size: 21px;
         font-weight: 800;
+        font-style: italic;
         color: #ffffff;
-        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
         margin-top: 2px;
     }
 

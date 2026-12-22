@@ -529,6 +529,210 @@
             transform: translateY(1px);
         }
 
+        /* Top News Section */
+        .top-news-section {
+            width: 100%;
+            background-color: #f8f9fa;
+            padding: 56px 24px 32px;
+        }
+
+        .top-news-heading-wrap {
+            max-width: 1184px;
+            margin: 0 auto 36px;
+            text-align: center;
+        }
+
+        .top-news-heading {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 40px;
+            line-height: 1.25;
+            color: #111827;
+        }
+
+        .top-news-heading-accent {
+            color: #aa192a;
+        }
+
+        .top-news-card {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 36px;
+            box-shadow: 0 12px 34px rgba(17, 24, 39, 0.08);
+            border: 1px solid rgba(170, 25, 42, 0.12);
+            display: grid;
+            grid-template-columns: 360px 1fr;
+            gap: 44px;
+            align-items: center;
+        }
+
+        .top-news-media {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 3px solid #aa192a;
+            box-shadow: 0 10px 24px rgba(170, 25, 42, 0.18);
+        }
+
+        .top-news-image {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+
+        .top-news-body {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .top-news-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #aa192a 0%, #8c1422 100%);
+            color: #fde68a;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .top-news-quote-mark {
+            font-family: Georgia, serif;
+            font-size: 56px;
+            line-height: 0.7;
+            color: #f59e0b;
+            margin-bottom: 10px;
+            user-select: none;
+        }
+
+        .top-news-quote {
+            font-family: 'Noto Sans Sinhala', 'Yaldevi', 'Nirmala UI', sans-serif;
+            font-weight: 600;
+            font-size: clamp(18px, 1.8vw, 23px);
+            line-height: 1.85;
+            color: #1f2937;
+            border-left: 4px solid #aa192a;
+            padding-left: 20px;
+        }
+
+        .top-news-accent-bar {
+            width: 96px;
+            height: 4px;
+            margin-top: 24px;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #aa192a 0%, #f59e0b 100%);
+        }
+
+        @media (max-width: 900px) {
+            .top-news-section {
+                padding: 48px 20px 56px;
+            }
+
+            .top-news-heading {
+                font-size: 32px;
+            }
+
+            .top-news-card {
+                grid-template-columns: 1fr;
+                padding: 24px;
+                gap: 28px;
+            }
+
+            .top-news-media {
+                max-width: 360px;
+                margin: 0 auto;
+            }
+        }
+
+        /* Auto Slider Section */
+        .home-slider-section {
+            width: 100%;
+            background-color: #ffffff;
+            padding: 16px 0 20px;
+            overflow: hidden;
+            border-top: 1px solid rgba(170, 25, 42, 0.08);
+        }
+
+        .home-slider-viewport {
+            width: 100%;
+            padding: 0 16px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .home-slider-track {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            width: max-content;
+            animation: homeSliderScroll 45s linear infinite;
+        }
+
+        .home-slider-viewport:hover .home-slider-track {
+            animation-play-state: paused;
+        }
+
+        .home-slider-item {
+            width: calc((100vw - 64px) / 3);
+            height: 340px;
+            flex-shrink: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid rgba(170, 25, 42, 0.16);
+            box-shadow: 0 8px 20px rgba(17, 24, 39, 0.08);
+            background-color: #f3f4f6;
+        }
+
+        .home-slider-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+
+        .home-slider-item:hover .home-slider-img {
+            transform: scale(1.05);
+        }
+
+        @keyframes homeSliderScroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .home-slider-track {
+                animation: none;
+                overflow-x: auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .home-slider-section {
+                padding: 14px 0 18px;
+            }
+
+            .home-slider-item {
+                width: 82vw;
+                height: 220px;
+            }
+        }
+
         /* Bottom of About Banner (Second Image) */
         .about-cta-section {
             width: 100%;
@@ -629,7 +833,7 @@
         .reach-out-section {
             width: 100%;
             background-color: #ffffff;
-            padding: 72px 24px 0;
+            padding: 36px 24px 0;
         }
 
         .reach-out-inner {
@@ -650,8 +854,7 @@
             object-fit: contain;
             object-position: bottom center;
             align-self: end;
-            
-            padding: 0px;
+            margin-bottom: 50px;
         }
 
         .reach-out-content {
@@ -1214,7 +1417,59 @@
             </div>
         </section>
 
-   
+        <!-- Top News Section -->
+        <section id="top-news" class="top-news-section" aria-label="Top News">
+            <div class="top-news-heading-wrap">
+                <h2 class="top-news-heading">
+                    Top <span class="top-news-heading-accent">News</span>
+                </h2>
+            </div>
+
+            <div class="top-news-card">
+                <div class="top-news-media">
+                    <img
+                        src="{{ asset('images/home/top-news.jpg') }}"
+                        alt="Top News"
+                        class="top-news-image"
+                    >
+                </div>
+
+                <div class="top-news-body">
+                    <span class="top-news-badge">Top News</span>
+                    <span class="top-news-quote-mark" aria-hidden="true">&ldquo;</span>
+                    <p class="top-news-quote">
+                        ජීවිතයේ අසීරු කාලසීමාවන් කිසි විටෙක අප කඩා බිඳ නොදමන අතර ඒ අසීරු කාලසීමාවන් අපගේ ඉවසීමත්, දරාගැනීමේ ධෛර්යයත්, සැඟවුණු ශක්තියත් පරික්ෂා කිරීමට උපකාරී වන මිණුම් දඬු වන්නේ ය.
+                    </p>
+                    <span class="top-news-accent-bar" aria-hidden="true"></span>
+                </div>
+            </div>
+        </section>
+
+        @php
+            $sliderFiles = glob(public_path('images/home/slider*.{jpg,jpeg,png,webp,JPG,JPEG,PNG,WEBP}'), GLOB_BRACE) ?: [];
+            natsort($sliderFiles);
+            $sliderImages = array_map(fn ($path) => asset('images/home/' . rawurlencode(basename($path))), array_values($sliderFiles));
+        @endphp
+
+        @if (count($sliderImages) > 0)
+            <!-- Auto Image Slider Section -->
+            <section class="home-slider-section" aria-label="Highlights Slider">
+                <div class="home-slider-viewport">
+                    <div class="home-slider-track">
+                        @foreach ($sliderImages as $imgUrl)
+                            <div class="home-slider-item">
+                                <img src="{{ $imgUrl }}" alt="Ravindra Jayasinghe Highlight" class="home-slider-img" loading="lazy">
+                            </div>
+                        @endforeach
+                        @foreach ($sliderImages as $imgUrl)
+                            <div class="home-slider-item" aria-hidden="true">
+                                <img src="{{ $imgUrl }}" alt="" class="home-slider-img" loading="lazy">
+                            </div>
+                        @endforeach
+                    </div>
+                </div>
+            </section>
+        @endif
 
         <!-- Reach Out Section -->
         <section id="contact-us" class="reach-out-section" aria-label="Reach Out">

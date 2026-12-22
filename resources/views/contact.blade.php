@@ -290,6 +290,7 @@
             object-fit: contain;
             object-position: bottom center;
             align-self: end;
+            margin-bottom: 50px;
         }
 
         .reach-out-content {
@@ -718,11 +719,12 @@
                 >
             </div>
         </section>
-        <!-- Reach Out Section -->
+        
+               <!-- Reach Out Section -->
         <section id="contact-us" class="reach-out-section" aria-label="Reach Out">
             <div class="reach-out-inner">
                 <img
-                    src="{{ asset('images/home/Group 6.png') }}"
+                    src="{{ asset('images/home/Group 6.jpeg') }}"
                     alt="Ravindra Jayasinghe"
                     class="reach-out-image"
                 >
