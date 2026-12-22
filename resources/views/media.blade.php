@@ -986,6 +986,7 @@
 නීතිඥ රවීන්ද්‍ර ජයසිංහ වැඩිම මනාපයෙන් කොළඹ දිස්ත්‍රීක්කයෙන් පාර්ලිමේන්තුවට.',
                             'url' => '#media-hub',
                         ],
+
                         [
                             'category' => 'interviews',
                             'label' => 'Interview',
@@ -1005,6 +1006,26 @@
                             'title' => 'Youth Debate & Oratory Mentorship Program Launch',
                             'excerpt' => 'Encouraging students in Colombo and Seethawaka to build confidence in public speaking, civic engagement, and leadership.',
                             'url' => '#media-hub',
+                        ],
+
+                         [
+                            'category' => 'speeches',
+                            'label' => 'Speech',
+                            'date' => 'Public Rally',
+                            'image' => 'images/media/speech3.jpg',
+                            'title' => 'නීතීඥ රවීන්ද්‍ර ජයසිංහ මැතිතුමාගෙ ජයග්‍රහනය',
+                            'excerpt' =>'නීතීඥ රවීන්ද්‍ර ජයසිංහ මැතිතුමාගෙ ජයග්‍රහනය තහවුරු කිරීම සඳහා අලුත්අම්බලම ප්‍රදේශයේ පැවති ජනහමුව අතරතුර',
+                            'url' => '#media-hub',
+                        ],
+
+                         [
+                            'category' => 'interviews',
+                            'label' => 'Interview',
+                            'date' => 'Radio & Print',
+                            'image' => 'images/media/interview1.jpg',
+                            'title' => 'පරිනත දේශපාලන සැලැස්මක් සමග ජනතාවාදී දේශපාලන ගමනක් යන්න එකතුවෙන්න!',
+                            'excerpt' => 'නීතිඥ රවීන්ද්‍ර ජයසිංහ වැඩිම මනාපයෙන් කොළඹ දිස්ත්‍රීක්කයෙන් පාර්ලිමේන්තුවට.මනාප අංකය: අංක 02',
+                            'url' => 'https://www.facebook.com/share/v/1JK5XR5t3T/',
                         ],
                     ];
                 @endphp
@@ -1036,23 +1057,6 @@
                             </div>
                         </article>
                     @endforeach
-                </div>
-
-                <!-- Press Inquiries Banner -->
-                <div class="media-press-banner">
-                    <div>
-                        <h3 class="media-press-title">Media &amp; Press Inquiries</h3>
-                        <p class="media-press-desc">
-                            Journalists, broadcasters, and event organizers can contact Ravindra Jayasinghe’s media desk for interviews, official statements, and high-resolution press assets.
-                        </p>
-                    </div>
-                    <a href="{{ url('/contact') }}" class="media-press-btn">
-                        Contact Media Desk
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </a>
                 </div>
             </div>
         </section>
