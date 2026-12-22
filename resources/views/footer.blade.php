@@ -9,6 +9,14 @@
             >
         </a>
 
+        <a href="{{ url('/') }}" class="footer-name-logo-link" aria-label="රවීන්ද්‍ර ජයසිංහ">
+            <img
+                src="{{ asset('images/raviname/new.png') }}"
+                alt="රවීන්ද්‍ර ජයසිංහ"
+                class="footer-name-logo"
+            >
+        </a>
+
         <nav class="footer-page-nav" aria-label="Footer site navigation">
             
             <a href="{{ url('/about-ravi') }}" class="footer-page-link">About Ravi</a>
@@ -32,4 +40,30 @@
         </div>
     </div>
 </footer>
+
+<style>
+    .footer-name-logo-link {
+        position: absolute;
+        top: 84px;
+        left: 340px;
+        display: block;
+        width: 390px;
+        height: 200px;
+    }
+
+    .footer-name-logo {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+    }
+
+    @media (max-width: 1280px) {
+        .footer-name-logo-link {
+            position: static;
+            width: 230px;
+            height: 120px;
+        }
+    }
+</style>
 
