@@ -88,7 +88,7 @@
 
         .nav-link {
             font-family: 'Inter', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             line-height: 20px;
             color: #ffffff;
@@ -424,7 +424,7 @@
 
         .footer-page-link {
             font-family: 'Inter', 'Poppins', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             color: rgba(255, 255, 255, 0.92);
             text-decoration: none;
@@ -438,9 +438,9 @@
 
         .footer-meta {
             position: absolute;
-            width: 477px;
+            width: 540px;
             top: 194px;
-            right: 120px;
+            right: 88px;
             color: #ffffff;
             text-align: center;
         }
@@ -473,6 +473,7 @@
             font-weight: 500;
             font-size: 14px;
             line-height: 34px;
+            white-space: nowrap;
             color: rgba(255, 255, 255, 0.9);
         }
 
@@ -743,10 +744,10 @@
                         <div>
                             <h3 class="reach-out-item-title">ADDRESS</h3>
                             <div class="reach-out-item-text">
-                                <p><strong>Colombo Office Address: .</strong></p>
-                                <p>No. 1316, Nelum Mawatha,</p>
-                                <p>Jayanthipura,</p>
-                                <p>Battaramulla, Sri Lanka.</p>
+                                <p><strong>Seethawaka Office Address: .</strong></p>
+                                <p>First Floor, 44B,</p>
+                                <p>High-Level Road,</p>
+                                <p>Kaluaggala, Sri Lanka.</p>
                             </div>
                         </div>
                     </div>
@@ -760,7 +761,7 @@
                             <h3 class="reach-out-item-title">EMAIL</h3>
                             <div class="reach-out-item-text">
                                 <p><strong>General Inquiries:</strong> <a href="mailto:connect@namalconnect.com">connect@namalconnect.com</a></p>
-                                <p><strong>SLPP Office:</strong> <a href="mailto:info@slpp.org.lk">info@slpp.org.lk</a></p>
+                                <p><strong>SLPP Office:</strong> <a href="mailto:info@ravindrajayasinghe.com">info@ravindrajayasinghe.com</a></p>
                             </div>
                         </div>
                     </div>
@@ -772,7 +773,7 @@
                         <div>
                             <h3 class="reach-out-item-title">PHONE NUMBERS</h3>
                             <div class="reach-out-item-text">
-                                <p><strong>Colombo Office:</strong> <a href="tel:+94112866277">+94 11 2866277</a></p>
+                                <p><strong>Seethawaka Office:</strong> <a href="tel:+94777711229">+94 77 7711229</a></p>
                             </div>
                         </div>
                     </div>
@@ -780,8 +781,8 @@
             </div>
         </section>
     </main>
-    
 
     @include('footer')
 </body>
 </html>
+

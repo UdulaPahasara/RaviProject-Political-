@@ -77,11 +77,12 @@
             align-items: center;
             gap: 36px;
             list-style: none;
+        
         }
 
         .nav-link {
             font-family: 'Inter', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             line-height: 20px;
             letter-spacing: 0px;
@@ -89,6 +90,7 @@
             text-decoration: none;
             white-space: nowrap;
             transition: opacity 0.2s ease;
+           
         }
 
         .nav-link:hover {
@@ -168,6 +170,34 @@
             text-align: center;
             position: relative;
             z-index: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-slogan-content {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 36px;
+            flex-wrap: wrap;
+        }
+
+        .hero-slogan-text-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero-slogan-logo {
+            height: 74px;
+            width: auto;
+            object-fit: contain;
+            flex-shrink: 0;
+            display: block;
+            scale: 1.22;
+            transform-origin: left center;
+            animation: sloganFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
         }
 
         .hero-slogan-text {
@@ -236,8 +266,21 @@
         @media (prefers-reduced-motion: reduce) {
             .hero-slogan-banner::before,
             .hero-slogan-text,
-            .hero-slogan-accent {
+            .hero-slogan-accent,
+            .hero-slogan-logo {
                 animation: none;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-slogan-content {
+                gap: 14px;
+            }
+
+            .hero-slogan-logo {
+                height: 54px;
+                scale: 1;
+                transform-origin: center;
             }
         }
 
@@ -416,8 +459,8 @@
         .about-portrait-img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
-            object-position: top center;
+            object-fit: fill;
+            display: block;
         }
 
         .about-text-box {
@@ -607,6 +650,8 @@
             object-fit: contain;
             object-position: bottom center;
             align-self: end;
+            
+            padding: 0px;
         }
 
         .reach-out-content {
@@ -741,7 +786,7 @@
 
         .footer-page-link {
             font-family: 'Inter', 'Poppins', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             line-height: 20px;
             color: rgba(255, 255, 255, 0.92);
@@ -757,10 +802,10 @@
 
         .footer-meta {
             position: absolute;
-            width: 477px;
+            width: 540px;
             height: 69px;
             top: 194px;
-            right: 120px;
+            right: 88px;
             color: #ffffff;
             text-align: center;
         }
@@ -799,6 +844,7 @@
             font-size: 14px;
             line-height: 34px;
             letter-spacing: 0px;
+            white-space: nowrap;
             color: rgba(255, 255, 255, 0.9);
         }
 
@@ -1111,10 +1157,20 @@
         <!-- Hero Bottom Sinhala Slogan -->
         <section class="hero-slogan-banner" aria-label="Campaign Slogan">
             <div class="hero-slogan-inner">
-                <p class="hero-slogan-text">
-                    කොළඹට උගත් , බුද්ධිමත් , ප්‍රතිපත්තිගරුක නායකත්වය
-                </p>
-                <span class="hero-slogan-accent" aria-hidden="true"></span>
+                <div class="hero-slogan-content">
+                    <div class="hero-slogan-text-wrap">
+                        <p class="hero-slogan-text">
+                            කොළඹට උගත් , බුද්ධිමත් , ප්‍රතිපත්තිගරුක නායකත්වය
+                        </p>
+                        <span class="hero-slogan-accent" aria-hidden="true"></span>
+                    </div>
+                    <img
+                        src="{{ asset('images/raviname/new.png') }}"
+                        alt=""
+                        class="hero-slogan-logo"
+                        aria-hidden="true"
+                    >
+                </div>
             </div>
         </section>
        
@@ -1123,7 +1179,7 @@
         <section id="about-ravi" class="about-section" aria-label="About Ravi">
             <div class="about-heading-wrap">
                 <h2 class="about-heading">
-                    About <span class="about-heading-accent">Ravi Jayasinghe</span>
+                    About <span class="about-heading-accent">Ravindra Jayasinghe</span>
                 </h2>
             </div>
 
@@ -1131,7 +1187,7 @@
                 <div class="about-inner">
                     <div class="about-image-frame">
                         <img
-                            src="{{ asset('images/home/Group 1.png') }}"
+                            src="{{ asset('images/home/Group 1-red.png') }}"
                             alt="Ravindra Shiran Jayasinghe"
                             class="about-portrait-img"
                         >
@@ -1164,7 +1220,7 @@
         <section id="contact-us" class="reach-out-section" aria-label="Reach Out">
             <div class="reach-out-inner">
                 <img
-                    src="{{ asset('images/home/Group 6.png') }}"
+                    src="{{ asset('images/home/Group 6.jpeg') }}"
                     alt="Ravindra Jayasinghe"
                     class="reach-out-image"
                 >
@@ -1186,10 +1242,10 @@
                         <div>
                             <h3 class="reach-out-item-title">ADDRESS</h3>
                             <div class="reach-out-item-text">
-                                <p><strong>Colombo Office Address: .</strong></p>
-                                <p>No. 1316, Nelum Mawatha,</p>
-                                <p>Jayanthipura,</p>
-                                <p>Battaramulla, Sri Lanka.</p>
+                                <p><strong>Seethawaka Office Address: .</strong></p>
+                                <p>First Floor, 44B,</p>
+                                <p>High-Level Road,</p>
+                                <p>Kaluaggala, Sri Lanka.</p>
                             </div>
                         </div>
                     </div>
@@ -1203,7 +1259,7 @@
                             <h3 class="reach-out-item-title">EMAIL</h3>
                             <div class="reach-out-item-text">
                                 <p><strong>General Inquiries:</strong> <a href="mailto:connect@namalconnect.com">connect@namalconnect.com</a></p>
-                                <p><strong>SLPP Office:</strong> <a href="mailto:info@slpp.org.lk">info@slpp.org.lk</a></p>
+                                <p><strong>SLPP Office:</strong> <a href="mailto:info@ravindrajayasinghe.com">info@ravindrajayasinghe.com</a></p>
                             </div>
                         </div>
                     </div>
@@ -1215,7 +1271,7 @@
                         <div>
                             <h3 class="reach-out-item-title">PHONE NUMBERS</h3>
                             <div class="reach-out-item-text">
-                                <p><strong>Colombo Office:</strong> <a href="tel:+94112866277">+94 11 2866277</a></p>
+                                <p><strong>Colombo Office:</strong> <a href="tel:+94777711229">+94 77 7711229</a></p>
                             </div>
                         </div>
                     </div>

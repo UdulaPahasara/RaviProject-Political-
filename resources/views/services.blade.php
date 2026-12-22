@@ -88,7 +88,7 @@
 
         .nav-link {
             font-family: 'Inter', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             line-height: 20px;
             letter-spacing: 0px;
@@ -458,7 +458,7 @@
 
         .footer-page-link {
             font-family: 'Inter', 'Poppins', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             line-height: 20px;
             color: rgba(255, 255, 255, 0.92);
@@ -474,10 +474,10 @@
 
         .footer-meta {
             position: absolute;
-            width: 477px;
+            width: 540px;
             height: 69px;
             top: 194px;
-            right: 120px;
+            right: 88px;
             color: #ffffff;
             text-align: center;
         }
@@ -516,6 +516,7 @@
             font-size: 14px;
             line-height: 34px;
             letter-spacing: 0px;
+            white-space: nowrap;
             color: rgba(255, 255, 255, 0.9);
         }
 

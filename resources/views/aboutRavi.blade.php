@@ -81,7 +81,7 @@
 
         .nav-link {
             font-family: 'Inter', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             line-height: 20px;
             letter-spacing: 0px;
@@ -162,6 +162,15 @@
             line-height: 1.65;
             color: rgba(255, 255, 255, 0.92);
             max-width: 610px;
+        }
+
+        .about-hero-name-logo {
+            display: block;
+            width: 420px;
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            object-fit: contain;
         }
 
         .about-hero-image {
@@ -350,6 +359,16 @@
             left: 81px;
         }
 
+        .about-cta-name-logo {
+            position: absolute;
+            top: 32px;
+            left: 81px;
+            width: 420px;
+            height: auto;
+            object-fit: contain;
+            pointer-events: none;
+        }
+
         .about-cta-col-1 {
             position: absolute;
             top: 0;
@@ -451,7 +470,7 @@
 
         .footer-page-link {
             font-family: 'Inter', 'Poppins', sans-serif;
-            font-weight: 500;
+            font-weight: 700;
             font-size: 14px;
             line-height: 20px;
             color: rgba(255, 255, 255, 0.92);
@@ -467,10 +486,10 @@
 
         .footer-meta {
             position: absolute;
-            width: 477px;
+            width: 540px;
             height: 69px;
             top: 194px;
-            right: 120px;
+            right: 88px;
             color: #ffffff;
             text-align: center;
         }
@@ -509,6 +528,7 @@
             font-size: 14px;
             line-height: 34px;
             letter-spacing: 0px;
+            white-space: nowrap;
             color: rgba(255, 255, 255, 0.9);
         }
 
@@ -570,11 +590,17 @@
 
             .about-cta-inner {
                 height: auto;
-                padding: 48px 24px 0;
+                padding: 170px 24px 0;
                 display: flex;
                 align-items: flex-end;
                 justify-content: space-between;
                 gap: 32px;
+            }
+
+            .about-cta-name-logo {
+                top: 20px;
+                left: 24px;
+                width: 280px;
             }
 
             .about-cta-group,
@@ -784,8 +810,12 @@
                     <p class="about-hero-desc">
                         Ravindra Jayasinghe’s journey from an accomplished Attorney-at-Law and student leader to a dedicated public representative is a testament to his unwavering commitment to Sri Lanka’s future. Drawing from his rich legal, administrative, and political experience, he is dedicated to building a more prosperous and inclusive Sri Lanka, where everyone has a chance to thrive.
                     </p>
+                    <img
+                        src="{{ asset('images/raviname/new.png') }}"
+                        alt="රවීන්ද්‍ර ජයසිංහ"
+                        class="about-hero-name-logo"
+                    >
                 </div>
-
                 <img
                     src="{{ asset('images/home/intro 3 2.png') }}"
                     alt="Ravindra Jayasinghe"
@@ -869,6 +899,11 @@
         <section class="about-cta-section" aria-label="Movement and Vision">
             <div class="about-cta-banner">
                 <div class="about-cta-inner">
+                    <img
+                        src="{{ asset('images/raviname/new.png') }}"
+                        alt="රවීන්ද්‍ර ජයසිංහ"
+                        class="about-cta-name-logo"
+                    >
                     <div class="about-cta-group">
                         <div class="about-cta-col-1">
                             <h3 class="about-cta-title">Join The Movement : Make A Diffrentce</h3>

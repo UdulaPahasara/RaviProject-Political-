@@ -1,9 +1,4 @@
 
-
-
-
-
-
 <footer class="site-footer">
     <div class="footer-inner">
         <a href="{{ url('/') }}" class="footer-logo-link" aria-label="Sri Lanka Podujana Peramuna">
@@ -32,7 +27,7 @@
                 <a href="#copyright-information" class="footer-link">Copyright Information</a>
             </nav>
             <p class="footer-copyright">
-                Copyright &copy; 2026 Ravindra Shiran Jayasinghe | Design By SATASME
+                Copyright &copy; 2027 Ravindra Shiran Jayasinghe | Web Design By SATASME
             </p>
         </div>
     </div>
