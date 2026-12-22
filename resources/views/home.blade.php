@@ -657,10 +657,9 @@
         /* Auto Slider Section */
         .home-slider-section {
             width: 100%;
-            background-color: #ffffff;
-            padding: 16px 0 20px;
+            background-color: #f8f9fa;
+            padding: 8px 0 24px;
             overflow: hidden;
-            border-top: 1px solid rgba(170, 25, 42, 0.08);
         }
 
         .home-slider-viewport {
@@ -724,13 +723,19 @@
 
         @media (max-width: 768px) {
             .home-slider-section {
-                padding: 14px 0 18px;
+                padding: 8px 0 18px;
             }
 
             .home-slider-item {
                 width: 82vw;
                 height: 220px;
             }
+        }
+
+        .home-section-divider {
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #aa192a 0%, #f59e0b 50%, #aa192a 100%);
         }
 
         /* Bottom of About Banner (Second Image) */
@@ -833,7 +838,7 @@
         .reach-out-section {
             width: 100%;
             background-color: #ffffff;
-            padding: 36px 24px 0;
+            padding: 16px 24px 0;
         }
 
         .reach-out-inner {
@@ -1470,6 +1475,8 @@
                 </div>
             </section>
         @endif
+
+        <div class="home-section-divider" aria-hidden="true"></div>
 
         <!-- Reach Out Section -->
         <section id="contact-us" class="reach-out-section" aria-label="Reach Out">

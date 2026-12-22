@@ -34,7 +34,7 @@
         </ul>
 
         <div class="navbar-constituency">
-            <span class="navbar-constituency-sub">කොළඹ දිස්ත්‍රික්කය</span>
+            <span class="navbar-constituency-sub">කොළඹ දිස්ත්‍රි<span class="tight-join">ක්කය</span></span>
             <span class="navbar-constituency-main">අවිස්සාවෙල්ල ආසනය</span>
         </div>
     </div>
@@ -63,7 +63,11 @@
         font-weight: 800;
         font-style: italic;
         color: #fde68a;
-        letter-spacing: 0.02em;
+        letter-spacing: 0;
+    }
+
+    .tight-join {
+        margin-left: -0.24em;
     }
 
     .navbar-constituency-main {
@@ -72,6 +76,7 @@
         font-weight: 800;
         font-style: italic;
         color: #ffffff;
+        letter-spacing: 0;
         text-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
         margin-top: 2px;
     }
