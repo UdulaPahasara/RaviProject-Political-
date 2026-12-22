@@ -1262,11 +1262,13 @@
                 left: 0;
                 right: 0;
                 height: auto;
-                background-color: #d90000;
+                background-color: rgba(170, 25, 42, 0.98);
                 flex-direction: column;
-                align-items: flex-start;
+                align-items: center;
+                text-align: center;
                 padding: 16px 24px;
                 gap: 16px;
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
             }
 
             .navbar-links.is-open {
@@ -1274,7 +1276,13 @@
             }
 
             .hero-section {
-                height: 460px;
+                height: auto;
+            }
+
+            .hero-image {
+                width: 100%;
+                height: auto;
+                object-fit: contain;
             }
 
             .slogan-card {
@@ -1283,12 +1291,33 @@
                 justify-items: center;
             }
 
+            .about-section {
+                padding-top: 48px;
+            }
+
+            .about-heading-wrap {
+                margin-bottom: 28px;
+            }
+
             .about-heading {
-                font-size: 38px;
+                font-size: 36px;
             }
 
             .about-inner {
                 grid-template-columns: 1fr;
+                text-align: center;
+                justify-items: center;
+                padding: 32px 20px;
+                gap: 24px;
+            }
+
+            .about-text-content {
+                text-align: center;
+            }
+
+            .about-read-more-wrap {
+                justify-content: center;
+                flex-wrap: wrap;
             }
 
             .about-cta-inner {
@@ -1316,6 +1345,7 @@
 
             .footer-inner {
                 flex-direction: column;
+                align-items: center;
                 text-align: center;
             }
 
@@ -1329,22 +1359,51 @@
                 justify-content: center;
                 font-size: 14px;
                 line-height: 1.6;
-             
+                white-space: normal;
             }
 
             .footer-copyright {
                 font-size: 13px;
                 line-height: 1.6;
                 margin-top: 8px;
+                white-space: normal;
+            }
+
+            .reach-out-section {
+                padding: 40px 20px 32px;
             }
 
             .reach-out-inner {
                 grid-template-columns: 1fr;
+                justify-items: center;
+                text-align: center;
+                gap: 28px;
+            }
+
+            .reach-out-image {
+                max-width: 320px;
+                margin: 0 auto;
+            }
+
+            .reach-out-content {
+                align-items: center;
             }
 
             .reach-out-heading {
                 font-size: 32px;
                 line-height: 1.3;
+            }
+
+            .reach-out-item {
+                padding-left: 0;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            .reach-out-icon {
+                margin-top: 0;
             }
         }
     </style>

@@ -528,6 +528,26 @@
                 margin-bottom: 0;
             }
 
+            .reach-out-section {
+                padding: 56px 24px 40px;
+            }
+
+            .reach-out-inner {
+                min-height: auto;
+                grid-template-columns: 1fr 1.15fr;
+                gap: 40px;
+            }
+
+            .reach-out-image {
+                max-width: 440px;
+                height: auto;
+                margin-bottom: 0;
+            }
+
+            .reach-out-heading {
+                font-size: 44px;
+            }
+
             .site-footer,
             .footer-inner {
                 height: auto;
@@ -548,6 +568,12 @@
                 position: static;
                 width: auto;
                 height: auto;
+            }
+
+            .footer-page-nav {
+                flex-wrap: wrap;
+                gap: 18px;
+                padding-bottom: 12px;
             }
 
             .footer-logo-link,
@@ -609,11 +635,13 @@
                 left: 0;
                 right: 0;
                 height: auto;
-                background-color: #aa192a;
+                background-color: rgba(170, 25, 42, 0.98);
                 flex-direction: column;
-                align-items: flex-start;
+                align-items: center;
+                text-align: center;
                 padding: 16px 24px;
                 gap: 16px;
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
             }
 
             .navbar-links.is-open {
@@ -649,8 +677,46 @@
                 display: none;
             }
 
+            .reach-out-section {
+                padding: 40px 20px 32px;
+            }
+
+            .reach-out-inner {
+                grid-template-columns: 1fr;
+                justify-items: center;
+                text-align: center;
+                gap: 28px;
+            }
+
+            .reach-out-image {
+                max-width: 320px;
+                margin: 0 auto;
+            }
+
+            .reach-out-content {
+                align-items: center;
+            }
+
+            .reach-out-heading {
+                font-size: 32px;
+                line-height: 1.3;
+            }
+
+            .reach-out-item {
+                padding-left: 0;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            .reach-out-icon {
+                margin-top: 0;
+            }
+
             .footer-inner {
                 flex-direction: column;
+                align-items: center;
                 text-align: center;
             }
 
@@ -658,6 +724,14 @@
             .footer-links {
                 flex-wrap: wrap;
                 justify-content: center;
+                white-space: normal;
+            }
+
+            .footer-copyright {
+                font-size: 13px;
+                line-height: 1.6;
+                margin-top: 8px;
+                white-space: normal;
             }
         }
     </style>

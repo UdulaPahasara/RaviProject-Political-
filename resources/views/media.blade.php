@@ -772,11 +772,13 @@
                 left: 0;
                 right: 0;
                 height: auto;
-                background-color: #d90000;
+                background-color: rgba(170, 25, 42, 0.98);
                 flex-direction: column;
-                align-items: flex-start;
+                align-items: center;
+                text-align: center;
                 padding: 16px 24px;
                 gap: 16px;
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
             }
 
             .navbar-links.is-open {
@@ -816,12 +818,31 @@
                 padding: 48px 16px 64px;
             }
 
+            .media-section-header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .media-filter-tabs {
+                justify-content: center;
+            }
+
             .media-section-title {
                 font-size: 30px;
             }
 
             .media-featured-body {
                 padding: 28px 24px;
+                align-items: center;
+                text-align: center;
+            }
+
+            .media-meta-row {
+                justify-content: center;
+            }
+
+            .media-action-link {
+                align-self: center;
             }
 
             .media-featured-title {
@@ -833,12 +854,20 @@
                 gap: 20px;
             }
 
+            .media-card-body {
+                align-items: center;
+                text-align: center;
+            }
+
             .media-press-banner {
                 padding: 28px 24px;
+                justify-content: center;
+                text-align: center;
             }
 
             .footer-inner {
                 flex-direction: column;
+                align-items: center;
                 text-align: center;
             }
 
@@ -852,12 +881,14 @@
                 justify-content: center;
                 font-size: 14px;
                 line-height: 1.6;
+                white-space: normal;
             }
 
             .footer-copyright {
                 font-size: 13px;
                 line-height: 1.6;
                 margin-top: 8px;
+                white-space: normal;
             }
         }
     </style>

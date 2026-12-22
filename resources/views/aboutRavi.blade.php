@@ -685,11 +685,13 @@
                 left: 0;
                 right: 0;
                 height: auto;
-                background-color: #d90000;
+                background-color: rgba(170, 25, 42, 0.98);
                 flex-direction: column;
-                align-items: flex-start;
+                align-items: center;
+                text-align: center;
                 padding: 16px 24px;
                 gap: 16px;
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
             }
 
             .navbar-links.is-open {
@@ -740,10 +742,22 @@
 
             .foundations-content {
                 padding: 32px 24px;
+                text-align: center;
             }
 
             .foundations-title {
                 font-size: 28px;
+            }
+
+            .foundations-item {
+                grid-template-columns: 1fr;
+                justify-items: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            .foundations-icon {
+                margin-top: 0;
             }
 
             .about-cta-inner {
@@ -771,6 +785,7 @@
 
             .footer-inner {
                 flex-direction: column;
+                align-items: center;
                 text-align: center;
             }
 
@@ -784,12 +799,14 @@
                 justify-content: center;
                 font-size: 14px;
                 line-height: 1.6;
+                white-space: normal;
             }
 
             .footer-copyright {
                 font-size: 13px;
                 line-height: 1.6;
                 margin-top: 8px;
+                white-space: normal;
             }
         }
     </style>
